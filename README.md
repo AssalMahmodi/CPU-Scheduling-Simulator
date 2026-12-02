@@ -145,7 +145,6 @@ CPU-Schedulers-Simulator/
 ├── SRTF/                    # Shortest Remaining Time First
 ├── MLFQ/                    # Multi-Level Feedback Queue
 ├── interface/               # GUI components
-├── Info/                    # Additional project info / assets
 ├── final code.py            # Main entry point
 ├── requirements.txt         # Python dependencies
 ├── Dockerfile               # Container setup
